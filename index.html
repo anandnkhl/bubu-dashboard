@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111827">
-  <title>Countdown to 6 February 2028</title>
+  <title>N ❤️ P</title>
   <style>
     :root {
       color-scheme: dark;
@@ -57,6 +57,10 @@
       text-wrap: balance;
     }
 
+    .title-part {
+      display: inline;
+    }
+
     .date {
       margin: 14px 0 38px;
       color: #cbd5e1;
@@ -67,11 +71,19 @@
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: clamp(8px, 2vw, 16px);
+      align-items: stretch;
     }
 
     .unit {
       min-width: 0;
-      padding: clamp(16px, 3vw, 24px) 8px;
+      width: min(100%, clamp(120px, 19vw, 146px));
+      aspect-ratio: 1 / 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      justify-self: center;
+      padding: 12px 8px;
       border: 1px solid rgb(255 255 255 / 9%);
       border-radius: 18px;
       background: rgb(15 23 42 / 72%);
@@ -79,7 +91,7 @@
 
     .value {
       display: block;
-      font-size: clamp(1.75rem, 7vw, 3.5rem);
+      font-size: clamp(1.5rem, 5vw, 3.5rem);
       font-variant-numeric: tabular-nums;
       font-weight: 750;
       line-height: 1;
@@ -106,18 +118,28 @@
         padding: clamp(24px, 7vw, 36px) clamp(16px, 5vw, 26px);
       }
 
-      .countdown {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
+      .title-part {
+        display: block;
       }
 
       .unit {
-        padding: 18px 8px;
+        width: 100%;
+        padding: 8px 2px;
       }
 
       .label {
-        font-size: 0.7rem;
-        letter-spacing: 0.08em;
+        margin-top: 8px;
+        font-size: clamp(0.55rem, 2.5vw, 0.7rem);
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+      }
+
+      .countdown {
+        gap: 8px;
+      }
+
+      .value {
+        font-size: clamp(1.25rem, 7vw, 2rem);
       }
 
       .date {
@@ -138,7 +160,7 @@
 <body>
   <main>
     <p class="eyebrow">Save The Date - 06 Feb 2028</p>
-    <h1>NIKHIL ❤️ PRAGYA</h1>
+    <h1><span class="title-part">NIKHIL</span> <span class="title-part">❤️</span> <span class="title-part">PRAGYA</span></h1>
     <p class="date">Countdown To Our Together Forever!</p>
 
     <section class="countdown" aria-label="Countdown" aria-live="off">
